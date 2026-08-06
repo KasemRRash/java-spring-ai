@@ -1,0 +1,20 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: java-spring-ai
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY}
+      chat:
+        options:
+          model: gpt-4o
+
+logging:
+  level:
+    root: INFO
+    com.java_spring_ai: INFO
+    org.springframework.ai: INFO
+
+
