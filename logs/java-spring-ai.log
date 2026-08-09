@@ -1,105 +1,43 @@
-2026-08-08 15:30:21 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplication - Starting JavaSpringAiApplication using Java 25.0.2 with PID 15828 (C:\Users\zuela\Downloads\java-spring-ai\java-spring-ai\target\classes started by zuela in C:\Users\zuela\Downloads\java-spring-ai\java-spring-ai)
-2026-08-08 15:30:21 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplication - No active profile set, falling back to 1 default profile: "default"
-2026-08-08 15:30:22 [main] INFO  traceId= spanId= o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
-2026-08-08 15:30:22 [main] INFO  traceId= spanId= o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
-2026-08-08 15:30:22 [main] INFO  traceId= spanId= o.a.catalina.core.StandardService - Starting service [Tomcat]
-2026-08-08 15:30:22 [main] INFO  traceId= spanId= o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
-2026-08-08 15:30:22 [main] INFO  traceId= spanId= o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1435 ms
-2026-08-08 15:30:22 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplication - Starting JavaSpringAiApplication using Java 25.0.2 with PID 36516 (C:\Users\zuela\Downloads\java-spring-ai\java-spring-ai\target\classes started by zuela in C:\Users\zuela\Downloads\java-spring-ai\java-spring-ai)
-2026-08-08 15:30:22 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplication - No active profile set, falling back to 1 default profile: "default"
-2026-08-08 15:30:23 [main] INFO  traceId= spanId= o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
-2026-08-08 15:30:23 [main] INFO  traceId= spanId= o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
-2026-08-08 15:30:23 [main] INFO  traceId= spanId= o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
-2026-08-08 15:30:23 [main] INFO  traceId= spanId= o.a.catalina.core.StandardService - Starting service [Tomcat]
-2026-08-08 15:30:23 [main] INFO  traceId= spanId= o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
-2026-08-08 15:30:23 [main] INFO  traceId= spanId= o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
-2026-08-08 15:30:23 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplication - Started JavaSpringAiApplication in 3.481 seconds (process running for 4.145)
-2026-08-08 15:30:23 [main] INFO  traceId= spanId= o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1013 ms
-2026-08-08 15:30:24 [main] INFO  traceId= spanId= o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
-2026-08-08 15:30:24 [main] WARN  traceId= spanId= o.s.b.w.s.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
-2026-08-08 15:30:24 [main] INFO  traceId= spanId= o.s.b.a.l.ConditionEvaluationReportLogger - 
-
-Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
-2026-08-08 15:30:24 [main] ERROR traceId= spanId= o.s.b.d.LoggingFailureAnalysisReporter - 
-
-***************************
-APPLICATION FAILED TO START
-***************************
-
-Description:
-
-Web server failed to start. Port 8081 was already in use.
-
-Action:
-
-Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
-
-2026-08-08 15:37:38 [http-nio-8081-exec-1] INFO  traceId= spanId= o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-08-08 15:37:38 [http-nio-8081-exec-1] INFO  traceId= spanId= o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
-2026-08-08 15:37:38 [http-nio-8081-exec-1] INFO  traceId= spanId= o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
-2026-08-08 16:10:11 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplicationTests - Starting JavaSpringAiApplicationTests using Java 25.0.2 with PID 15180 (started by zuela in C:\Users\zuela\Downloads\java-spring-ai\java-spring-ai)
-2026-08-08 16:10:11 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplicationTests - No active profile set, falling back to 1 default profile: "default"
-2026-08-08 16:10:13 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplicationTests - Started JavaSpringAiApplicationTests in 2.259 seconds (process running for 3.318)
-2026-08-08 16:17:55 [SpringApplicationShutdownHook] INFO  traceId= spanId= o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
-2026-08-08 16:17:55 [tomcat-shutdown] INFO  traceId= spanId= o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
-2026-08-08 16:18:00 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplication - Starting JavaSpringAiApplication using Java 25.0.2 with PID 37220 (C:\Users\zuela\Downloads\java-spring-ai\java-spring-ai\target\classes started by zuela in C:\Users\zuela\Downloads\java-spring-ai\java-spring-ai)
-2026-08-08 16:18:00 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplication - No active profile set, falling back to 1 default profile: "default"
-2026-08-08 16:18:01 [main] INFO  traceId= spanId= o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
-2026-08-08 16:18:01 [main] INFO  traceId= spanId= o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
-2026-08-08 16:18:01 [main] INFO  traceId= spanId= o.a.catalina.core.StandardService - Starting service [Tomcat]
-2026-08-08 16:18:01 [main] INFO  traceId= spanId= o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
-2026-08-08 16:18:01 [main] INFO  traceId= spanId= o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 938 ms
-2026-08-08 16:18:02 [main] INFO  traceId= spanId= o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
-2026-08-08 16:18:02 [main] INFO  traceId= spanId= o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
-2026-08-08 16:18:02 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplication - Started JavaSpringAiApplication in 2.644 seconds (process running for 3.182)
-2026-08-08 16:23:04 [SpringApplicationShutdownHook] INFO  traceId= spanId= o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
-2026-08-08 16:23:04 [tomcat-shutdown] INFO  traceId= spanId= o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
-2026-08-08 16:23:31 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplication - Starting JavaSpringAiApplication using Java 25.0.2 with PID 35780 (C:\Users\zuela\Downloads\java-spring-ai\java-spring-ai\target\classes started by zuela in C:\Users\zuela\Downloads\java-spring-ai\java-spring-ai)
-2026-08-08 16:23:31 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplication - No active profile set, falling back to 1 default profile: "default"
-2026-08-08 16:23:32 [main] INFO  traceId= spanId= o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
-2026-08-08 16:23:32 [main] INFO  traceId= spanId= o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
-2026-08-08 16:23:32 [main] INFO  traceId= spanId= o.a.catalina.core.StandardService - Starting service [Tomcat]
-2026-08-08 16:23:32 [main] INFO  traceId= spanId= o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
-2026-08-08 16:23:32 [main] INFO  traceId= spanId= o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 917 ms
-2026-08-08 16:23:33 [main] WARN  traceId= spanId= o.s.b.w.s.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'openAIChatController' defined in file [C:\Users\zuela\Downloads\java-spring-ai\java-spring-ai\target\classes\com\java_spring_ai\chat\openai\OpenAIChatController.class]: Unsatisfied dependency expressed through constructor parameter 1: Error creating bean with name 'openAIService' defined in file [C:\Users\zuela\Downloads\java-spring-ai\java-spring-ai\target\classes\com\java_spring_ai\chat\openai\OpenAIService.class]: Unsatisfied dependency expressed through constructor parameter 0: No qualifying bean of type 'com.fasterxml.jackson.databind.ObjectMapper' available: expected at least 1 bean which qualifies as autowire candidate. Dependency annotations: {}
-2026-08-08 16:23:33 [main] INFO  traceId= spanId= o.a.catalina.core.StandardService - Stopping service [Tomcat]
-2026-08-08 16:23:33 [main] INFO  traceId= spanId= o.s.b.a.l.ConditionEvaluationReportLogger - 
-
-Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
-2026-08-08 16:23:33 [main] ERROR traceId= spanId= o.s.b.d.LoggingFailureAnalysisReporter - 
-
-***************************
-APPLICATION FAILED TO START
-***************************
-
-Description:
-
-Parameter 0 of constructor in com.java_spring_ai.chat.openai.OpenAIService required a bean of type 'com.fasterxml.jackson.databind.ObjectMapper' that could not be found.
-
-
-Action:
-
-Consider defining a bean of type 'com.fasterxml.jackson.databind.ObjectMapper' in your configuration.
-
-2026-08-08 16:27:57 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplicationTests - Starting JavaSpringAiApplicationTests using Java 25.0.2 with PID 16872 (started by zuela in C:\Users\zuela\Downloads\java-spring-ai\java-spring-ai)
-2026-08-08 16:27:57 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplicationTests - No active profile set, falling back to 1 default profile: "default"
-2026-08-08 16:27:59 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplicationTests - Started JavaSpringAiApplicationTests in 2.058 seconds (process running for 3.118)
-2026-08-08 16:28:48 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplicationTests - Starting JavaSpringAiApplicationTests using Java 25.0.2 with PID 22292 (started by zuela in C:\Users\zuela\Downloads\java-spring-ai\java-spring-ai)
-2026-08-08 16:28:48 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplicationTests - No active profile set, falling back to 1 default profile: "default"
-2026-08-08 16:28:49 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplicationTests - Started JavaSpringAiApplicationTests in 2.038 seconds (process running for 3.025)
-2026-08-08 16:29:18 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplicationTests - Starting JavaSpringAiApplicationTests using Java 25.0.2 with PID 31916 (started by zuela in C:\Users\zuela\Downloads\java-spring-ai\java-spring-ai)
-2026-08-08 16:29:18 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplicationTests - No active profile set, falling back to 1 default profile: "default"
-2026-08-08 16:29:20 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplicationTests - Started JavaSpringAiApplicationTests in 2.25 seconds (process running for 3.472)
-2026-08-08 16:30:09 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplication - Starting JavaSpringAiApplication using Java 25.0.2 with PID 24860 (C:\Users\zuela\Downloads\java-spring-ai\java-spring-ai\target\classes started by zuela in C:\Users\zuela\Downloads\java-spring-ai\java-spring-ai)
-2026-08-08 16:30:09 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplication - No active profile set, falling back to 1 default profile: "default"
-2026-08-08 16:30:10 [main] INFO  traceId= spanId= o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
-2026-08-08 16:30:10 [main] INFO  traceId= spanId= o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
-2026-08-08 16:30:10 [main] INFO  traceId= spanId= o.a.catalina.core.StandardService - Starting service [Tomcat]
-2026-08-08 16:30:10 [main] INFO  traceId= spanId= o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
-2026-08-08 16:30:10 [main] INFO  traceId= spanId= o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 887 ms
-2026-08-08 16:30:11 [main] INFO  traceId= spanId= o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
-2026-08-08 16:30:11 [main] INFO  traceId= spanId= o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
-2026-08-08 16:30:11 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplication - Started JavaSpringAiApplication in 2.322 seconds (process running for 2.873)
-2026-08-08 16:30:19 [http-nio-8081-exec-1] INFO  traceId= spanId= o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-08-08 16:30:19 [http-nio-8081-exec-1] INFO  traceId= spanId= o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
-2026-08-08 16:30:19 [http-nio-8081-exec-1] INFO  traceId= spanId= o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-08-09 17:49:12 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplication - Starting JavaSpringAiApplication using Java 25.0.2 with PID 15656 (C:\Users\zuela\Downloads\java-spring-ai\java-spring-ai\target\classes started by zuela in C:\Users\zuela\Downloads\java-spring-ai\java-spring-ai)
+2026-08-09 17:49:12 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplication - No active profile set, falling back to 1 default profile: "default"
+2026-08-09 17:49:13 [main] INFO  traceId= spanId= o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-08-09 17:49:13 [main] INFO  traceId= spanId= o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-08-09 17:49:13 [main] INFO  traceId= spanId= o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-08-09 17:49:13 [main] INFO  traceId= spanId= o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-08-09 17:49:13 [main] INFO  traceId= spanId= o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1019 ms
+2026-08-09 17:49:15 [main] INFO  traceId= spanId= o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-08-09 17:49:15 [main] INFO  traceId= spanId= o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-08-09 17:49:15 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplication - Started JavaSpringAiApplication in 2.924 seconds (process running for 3.766)
+2026-08-09 17:50:44 [http-nio-8081-exec-1] INFO  traceId= spanId= o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-09 17:50:44 [http-nio-8081-exec-1] INFO  traceId= spanId= o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-08-09 17:50:44 [http-nio-8081-exec-1] INFO  traceId= spanId= o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-08-09 18:16:05 [SpringApplicationShutdownHook] INFO  traceId= spanId= o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-08-09 18:16:05 [tomcat-shutdown] INFO  traceId= spanId= o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-08-09 18:16:09 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplication - Starting JavaSpringAiApplication using Java 25.0.2 with PID 38440 (C:\Users\zuela\Downloads\java-spring-ai\java-spring-ai\target\classes started by zuela in C:\Users\zuela\Downloads\java-spring-ai\java-spring-ai)
+2026-08-09 18:16:09 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplication - No active profile set, falling back to 1 default profile: "default"
+2026-08-09 18:16:10 [main] INFO  traceId= spanId= o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-08-09 18:16:10 [main] INFO  traceId= spanId= o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-08-09 18:16:10 [main] INFO  traceId= spanId= o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-08-09 18:16:10 [main] INFO  traceId= spanId= o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-08-09 18:16:10 [main] INFO  traceId= spanId= o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1010 ms
+2026-08-09 18:16:11 [main] INFO  traceId= spanId= o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-08-09 18:16:11 [main] INFO  traceId= spanId= o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-08-09 18:16:11 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplication - Started JavaSpringAiApplication in 2.651 seconds (process running for 3.189)
+2026-08-09 18:19:20 [http-nio-8081-exec-1] INFO  traceId= spanId= o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-09 18:19:20 [http-nio-8081-exec-1] INFO  traceId= spanId= o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-08-09 18:19:20 [http-nio-8081-exec-1] INFO  traceId= spanId= o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-08-09 18:23:27 [SpringApplicationShutdownHook] INFO  traceId= spanId= o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-08-09 18:23:27 [tomcat-shutdown] INFO  traceId= spanId= o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-08-09 18:23:31 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplication - Starting JavaSpringAiApplication using Java 25.0.2 with PID 28792 (C:\Users\zuela\Downloads\java-spring-ai\java-spring-ai\target\classes started by zuela in C:\Users\zuela\Downloads\java-spring-ai\java-spring-ai)
+2026-08-09 18:23:31 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplication - No active profile set, falling back to 1 default profile: "default"
+2026-08-09 18:23:32 [main] INFO  traceId= spanId= o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8081 (http)
+2026-08-09 18:23:32 [main] INFO  traceId= spanId= o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8081"]
+2026-08-09 18:23:32 [main] INFO  traceId= spanId= o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-08-09 18:23:32 [main] INFO  traceId= spanId= o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-08-09 18:23:32 [main] INFO  traceId= spanId= o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 879 ms
+2026-08-09 18:23:33 [main] INFO  traceId= spanId= o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8081"]
+2026-08-09 18:23:33 [main] INFO  traceId= spanId= o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8081 (http) with context path '/'
+2026-08-09 18:23:33 [main] INFO  traceId= spanId= c.j.JavaSpringAiApplication - Started JavaSpringAiApplication in 2.407 seconds (process running for 2.94)
+2026-08-09 18:23:45 [http-nio-8081-exec-2] INFO  traceId= spanId= o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-08-09 18:23:45 [http-nio-8081-exec-2] INFO  traceId= spanId= o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-08-09 18:23:45 [http-nio-8081-exec-2] INFO  traceId= spanId= o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
