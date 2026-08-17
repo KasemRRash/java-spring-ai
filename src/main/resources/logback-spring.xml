@@ -27,11 +27,6 @@
         </rollingPolicy>
     </appender>
 
-    <logger name="com.openai" level="INFO" additivity="false">
-        <appender-ref ref="FILE"/>
-        <appender-ref ref="STDOUT"/>
-    </logger>
-
     <root level="INFO">
         <appender-ref ref="FILE"/>
         <appender-ref ref="STDOUT"/>
