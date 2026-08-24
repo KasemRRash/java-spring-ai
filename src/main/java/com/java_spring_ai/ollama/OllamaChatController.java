@@ -16,7 +16,7 @@ import java.time.Duration;
 import java.util.List;
 
 @RestController
-@RequestMapping({"/api/ollama/chat", "/api/openai/chat"})
+@RequestMapping("/api/ollama/chat")
 public class OllamaChatController {
 
     private static final String SUMMARIZATION_SYSTEM_PROMPT = """

@@ -8,9 +8,8 @@ import org.springframework.context.annotation.Configuration;
 @Configuration
 public class AIProviderConfig {
 
-    @Bean("ollamaChatClient")
+    @Bean({"ollamaChatClient", "openAIChatClient"})
     ChatClient ollamaChatClient(OllamaChatModel ollamaChatModel) {
-
         return ChatClient.builder(ollamaChatModel).build();
     }
 }

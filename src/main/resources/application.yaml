@@ -10,10 +10,14 @@ spring:
       chat:
         options:
           model: mistral:7b
-          max-new-tokens: 512
+          num-predict: 512
           temperature: 0.7
 logging:
   level:
     root: INFO
     com.java_spring_ai: INFO
     org.springframework.ai: INFO
+
+app:
+  docker-model-runner:
+    enabled: false
